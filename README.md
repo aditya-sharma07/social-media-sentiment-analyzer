@@ -2,6 +2,10 @@
 
 A Streamlit application that turns exported WhatsApp conversations into insights about sentiment, emotions, and communication habits. It supports individual and group chats, including conversations written in English and Hinglish.
 
+## Live demo
+
+[Open the Social Media Sentiment Analyzer](https://social-media-sentiment-analyzer-aditya.streamlit.app/)
+
 ## Features
 
 - Upload WhatsApp chat exports in `.txt` or `.zip` format from Android or iOS.
